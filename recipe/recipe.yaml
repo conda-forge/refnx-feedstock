@@ -2,8 +2,8 @@ schema_version: 1
 
 context:
   name: refnx
-  version: "0.1.67"
-  sha256: 77870379d27f158a112e53429ebbbf775ce0fb4dea68f4cf95b1dc33e4f74860
+  version: "0.1.68"
+  sha256: 9f3f6a24d763ef3b08f13477d0302a7e701a41cac8650011c440935927782c5f
   numpy: "2.0.0"
   python_min: "3.11"
 
